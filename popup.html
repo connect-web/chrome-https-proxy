@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <style>
+        body { font-family: system-ui, Arial; margin: 12px; width: 320px; }
+        input, select, button { width: 100%; box-sizing: border-box; padding: 8px; margin: 6px 0; }
+        .row { display: flex; gap: 8px; }
+        .row > * { flex: 1; }
+        .muted { font-size: 12px; opacity: 0.75; }
+        .status { font-size: 12px; margin-top: 6px; }
+    </style>
+</head>
+<body>
+<div class="muted">Format: <code>ip:port:user:pass</code> or <code>ip:port</code></div>
+
+<input id="proxyInput" placeholder="123.45.67.89:8080:user:pass" />
+
+<div class="row">
+    <select id="scheme">
+        <option value="http">http (default)</option>
+        <option value="https">https</option>
+    </select>
+    <button id="applyBtn">Apply</button>
+</div>
+
+<div class="row">
+    <button id="disableBtn">Disable</button>
+    <button id="clearBtn">Clear saved</button>
+</div>
+
+<div id="status" class="status muted"></div>
+
+<script src="popup.js"></script>
+</body>
+</html>

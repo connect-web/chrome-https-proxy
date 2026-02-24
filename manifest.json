@@ -1,0 +1,9 @@
+{
+  "name": "Proxy Switcher (HTTP default)",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "permissions": ["proxy", "storage", "webRequest"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Proxy Switcher" }
+}
